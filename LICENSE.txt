@@ -1,0 +1,10 @@
+Salón Local — demo de evaluación
+Copyright (c) 2026 Roberto. Todos los derechos reservados.
+
+Esta demo, su código, su diseño, sus textos e imágenes son propiedad de su autor y se facilitan
+únicamente para evaluar la aplicación. No se concede ninguna licencia de uso, copia, modificación,
+publicación, distribución, sublicencia ni venta, total o parcial, sin permiso previo y por escrito
+del autor.
+
+La posibilidad técnica de descargar estos archivos desde un navegador no implica ninguna
+autorización para usarlos fuera de esta demo.
